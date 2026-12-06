@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <dimen name="app_horizontal_padding">16dp</dimen>
+
+    <dimen name="padding_medium">16dp</dimen>
+    <dimen name="padding_small">12dp</dimen>
     <dimen name="padding_xsmall">8dp</dimen>
     <dimen name="padding_xxsmall">4dp</dimen>
+
+    <dimen name="space_sxmall">8dp</dimen>
     <dimen name="space_xxsmall">4dp</dimen>
+
     <dimen name="icon_size_xsmall">16dp</dimen>
+
+    <dimen name="search_box_height">36dp</dimen>
+    <dimen name="search_box_corner_radius">24dp</dimen>
+
     <dimen name="place_item_corner_radius">16dp</dimen>
     <dimen name="place_item_overlay_height">56dp</dimen>
 
