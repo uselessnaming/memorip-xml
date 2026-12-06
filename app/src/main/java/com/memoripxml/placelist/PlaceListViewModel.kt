@@ -9,13 +9,13 @@ import com.memoripxml.placelist.model.PlaceUiModel
 import com.memoripxml.placelist.model.PlaceUiState
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
 
 @OptIn(ExperimentalCoroutinesApi::class)
 class PlaceListViewModel(
     placeRepository: PlaceListRepository
 ): ViewModel() {
-
-    private fun _uiState = MutableStateFlow(PlaceUiState())
+    private val _uiState = MutableStateFlow<PlaceUiState>(PlaceUiState())
     val uiState: StateFlow<PlaceUiState> = _uiState.asStateFlow()
 
     val placesPagingFlow: Flow<PagingData<PlaceUiModel>> = uiState
