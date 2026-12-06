@@ -7,7 +7,7 @@
     <dimen name="padding_xsmall">8dp</dimen>
     <dimen name="padding_xxsmall">4dp</dimen>
 
-    <dimen name="space_sxmall">8dp</dimen>
+    <dimen name="space_xsmall">8dp</dimen>
     <dimen name="space_xxsmall">4dp</dimen>
 
     <dimen name="icon_size_xsmall">16dp</dimen>
