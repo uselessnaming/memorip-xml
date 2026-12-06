@@ -2,4 +2,9 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="memorip_primary">#FF1ABC9C</color>
+    <color name="memorip_primary_container">#FFF7F7F7</color>
+    <color name="memorip_background">#FFFFFFFF</color>
+    <color name="memorip_on_surface">#FF222222</color>
+    <color name="memorip_gray">#FF73777C</color>
 </resources>
