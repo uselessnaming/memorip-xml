@@ -5,4 +5,7 @@
     <string name="place_list_empty">장소가 없습니다.</string>
     <string name="place_list_no_title">제목 없음</string>
     <string name="place_list_no_address_title">사용자 지정</string>
+
+    <string name="error_full_screen_retry_button">다시 시도</string>
+    <string name="error_full_screen_error_default_message">잠시 후 다시 시도해주세요.</string>
 </resources>
