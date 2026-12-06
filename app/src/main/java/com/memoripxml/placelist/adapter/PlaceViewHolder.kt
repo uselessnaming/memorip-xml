@@ -1,6 +1,8 @@
 package com.memoripxml.placelist.adapter
 
 import android.view.LayoutInflater
+import android.view.ViewGroup
+import androidx.core.view.updateLayoutParams
 import androidx.recyclerview.widget.RecyclerView
 import com.memoripxml.databinding.ItemPlaceBinding
 import com.memoripxml.placelist.model.PlaceUiModel
@@ -12,7 +14,7 @@ class PlaceViewHolder private constructor(
 
     private var boundPlaceId: String? = null
 
-    init { binding.root.setOnClickListener { bouncPlaceId?.let(onItemClick) } }
+    init { binding.root.setOnClickListener { boundPlaceId?.let(onItemClick) } }
 
     fun bind(place: PlaceUiModel) {
         boundPlaceId = place.placeId
