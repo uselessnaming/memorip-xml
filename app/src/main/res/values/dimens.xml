@@ -7,4 +7,8 @@
     <dimen name="icon_size_xsmall">16dp</dimen>
     <dimen name="place_item_corner_radius">16dp</dimen>
     <dimen name="place_item_overlay_height">56dp</dimen>
+
+    <dimen name="place_grid_min_cell_width">160dp</dimen>
+    <dimen name="place_grid_half_spacing">2dp</dimen>
+    <dimen name="place_grid_horizontal_padding">14dp</dimen>
 </resources>
