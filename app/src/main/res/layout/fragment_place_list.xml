@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/memorip_background"
+    tools:context=".placelist.PlaceListFragment">
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rcv_place_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingHorizontal="@dimen/place_grid_horizontal_padding"
+        tools:listitem="@layout/item_place"/>
+
+</FrameLayout>
