@@ -10,6 +10,12 @@ class DummyPlacePagingSource(
 ): PagingSource<Int, PlaceListItem>() {
     override suspend fun load(params: LoadParams<Int>): LoadResult<Int, PlaceListItem> {
         delay(500.milliseconds)
+
+        if (failNextLoad) {
+            failNextLoad = false
+            return LoadResult.Error(IllegalStateException("더미 에러: 서버에 연결할 수 없습니다."))
+        }
+
         val filtered = DUMMY_PLACES.filter {
             query.isNullOrBlank() || it.title.contains(query) || it.address.contains(query)
         }
@@ -25,7 +31,9 @@ class DummyPlacePagingSource(
 
     override fun getRefreshKey(state: PagingState<Int, PlaceListItem>): Int? = null
 
+
     companion object {
+        var failNextLoad = true
         private val ratios = listOf(0.75f, 1f, 1.33f)
 
         val DUMMY_PLACES: List<PlaceListItem> = (1..60).map { i ->
