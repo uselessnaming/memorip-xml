@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">MemoripXML</string>
+
+    <string name="place_list_search">검색</string>
+    <string name="place_list_empty">장소가 없습니다.</string>
+    <string name="place_list_no_title">제목 없음</string>
+    <string name="place_list_no_address_title">사용자 지정</string>
 </resources>
